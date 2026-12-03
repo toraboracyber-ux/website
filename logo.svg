@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Torabora Cyber</title>
+  <desc id="desc">Green computer monitor with a customer support headset and mountain graphic, with Torabora Cyber lettering.</desc>
+  <rect width="512" height="512" fill="#101110"/>
+  <g fill="none" stroke="#65d52c" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="12" d="M169 147a87 87 0 0 1 174 0"/>
+    <path stroke-width="11" d="M190 151h132M114 151h28m228 0h28M114 151v164a12 12 0 0 0 12 12h260a12 12 0 0 0 12-12V151"/>
+    <path stroke-width="11" d="M115 286h281M228 327l-6 28m69-28 6 28m-93 0h111"/>
+    <path stroke-width="12" d="M169 151v57a13 13 0 0 1-13 13h-8a13 13 0 0 1-13-13v-34a23 23 0 0 1 23-23h11m174 0h11a23 23 0 0 1 23 23v34a13 13 0 0 1-13 13h-8a13 13 0 0 1-13-13v-57"/>
+    <path stroke-width="11" d="M357 206v22a40 40 0 0 1-40 40h-21"/>
+    <path stroke-width="16" d="M296 268h-26"/>
+    <path stroke-width="9" d="m155 260 48-38 35-40 22-24 26 29 18 14 26 30"/>
+  </g>
+  <path fill="#65d52c" d="m235 231 27-48 21 29 18 18-31-11-32 12z"/>
+  <text x="256" y="414" fill="#65d52c" font-family="Arial,sans-serif" font-size="53" font-weight="800" letter-spacing="1" text-anchor="middle">TORABORA</text>
+  <text x="256" y="465" fill="#65d52c" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="10" text-anchor="middle">CYBER</text>
+</svg>

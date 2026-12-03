@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Torabora Cyber — printing, photocopying, scanning, typing and online services. Fast, friendly and reliable cyber café services.">
+  <meta name="theme-color" content="#101310">
+  <title>Torabora Cyber | Your Digital Service Centre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#65d52c;--green2:#8bf044;--ink:#101310;--muted:#aab2a7;--paper:#f6f8f4;--line:#e4e9e1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:#182017;background:#fff}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:#0b0e0b;color:#d5ded1;font-size:13px;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,19,16,.97);backdrop-filter:blur(12px);border-bottom:1px solid #252c24}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;color:#fff;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.5px}
+    .brand img{width:56px;height:56px;object-fit:cover;border-radius:10px}.brand small{display:block;color:var(--green);font-size:10px;letter-spacing:4px;margin-top:1px}
+    .links{display:flex;align-items:center;gap:30px;color:#e5e9e2;font-size:14px;font-weight:600}.links a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:#10200b;padding:13px 20px;border-radius:8px;font-weight:800;border:0;cursor:pointer;transition:.2s}
+    .btn:hover{background:var(--green2);transform:translateY(-2px)}.btn-outline{background:transparent;color:#fff;border:1px solid #596253}.btn-outline:hover{color:#101310;border-color:var(--green)}
+    .menu-btn{display:none;background:none;border:1px solid #4b5547;color:#fff;border-radius:7px;padding:9px 12px;font-size:21px}
+    .hero{background:radial-gradient(ellipse at 78% 40%,rgba(101,213,44,.16),transparent 38%),linear-gradient(115deg,#101510,#171e16 62%,#101310);color:#fff;overflow:hidden}
+    .hero-grid{min-height:590px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding-top:55px;padding-bottom:65px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--green)}
+    h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(42px,5.7vw,72px);line-height:1.06;letter-spacing:-2.8px;margin:22px 0}
+    h1 span{color:var(--green)}.hero p{color:#c1cabe;max-width:570px;font-size:17px;line-height:1.8;margin-bottom:30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{display:flex;align-items:center;gap:12px;margin-top:36px;color:#b6c0b1;font-size:13px}
+    .hero-note strong{color:#fff}.pulse{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 6px #65d52c22}
+    .hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:390px}
+    .hero-logo{width:min(100%,390px);border-radius:25px;box-shadow:0 30px 90px #0009;border:1px solid #394435}
+    .orbit{position:absolute;width:440px;height:440px;border:1px solid #65d52c35;border-radius:50%;z-index:0}.hero-logo{position:relative;z-index:1}
+    .float-tag{position:absolute;z-index:2;bottom:35px;left:-5px;background:#fff;color:#182017;padding:14px 18px;border-radius:12px;box-shadow:0 12px 35px #0005;font-weight:800;font-size:13px}
+    .float-tag span{display:block;color:#687164;font-weight:500;font-size:11px;margin-top:3px}
+    .trust{background:var(--green);padding:18px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;color:#14220e;font-size:14px}.trust-item b{font-size:20px}
+    section{padding:88px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head .eyebrow{justify-content:center}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:14px 0}.section-head p{color:#687265;line-height:1.75;margin:0}
+    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;border:1px solid var(--line);padding:27px;border-radius:14px;transition:.2s}.service-card:hover{transform:translateY(-5px);border-color:#b7e99b;box-shadow:0 15px 35px #1c30100d}
+    .service-icon{width:52px;height:52px;display:grid;place-items:center;background:#edfae6;color:#378d17;border-radius:12px;font-size:25px;margin-bottom:20px}
+    .service-card h3{margin:0 0 9px;font-size:19px}.service-card p{color:#687265;line-height:1.7;font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:65px}.about-visual{background:#111711;border-radius:20px;padding:25px;position:relative;overflow:hidden}
+    .about-visual img{width:100%;display:block;border-radius:12px}.about-copy h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:15px 0}.about-copy p{color:#657061;line-height:1.85}
+    .check-list{list-style:none;padding:0;margin:24px 0;display:grid;gap:13px}.check-list li{display:flex;gap:11px;align-items:flex-start;font-weight:600;font-size:14px}.check{color:#4eae24;font-weight:900}
+    .cta{background:#111711;color:#fff;padding:64px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:clamp(27px,3.5vw,39px);margin:0 0 10px}.cta p{color:#bac5b5;margin:0;line-height:1.7}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px}.contact-info{background:#111711;color:#fff;padding:32px;border-radius:16px}.contact-info h3{font-size:24px;margin:0 0 10px}.contact-info>p{color:#b8c3b4;line-height:1.7;font-size:14px}
+    .contact-line{display:flex;gap:14px;margin-top:25px;align-items:flex-start}.contact-line .service-icon{flex:0 0 44px;width:44px;height:44px;margin:0}.contact-line strong{display:block;margin:2px 0 5px}.contact-line span{color:#b8c3b4;font-size:13px}
+    .contact-panel{background:#fff;border:1px solid var(--line);padding:32px;border-radius:16px}.contact-panel h3{font-size:23px;margin:0 0 8px}.contact-panel p{color:#687265;font-size:14px;line-height:1.7}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-top:16px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;padding:13px 14px;border:1px solid #dce3d8;border-radius:8px;font:inherit;font-size:14px;background:#fff}.field textarea{min-height:110px;resize:vertical}
+    footer{background:#090c09;color:#aab5a5;padding:30px 0;font-size:13px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.footer-brand{color:#fff;font-weight:800;letter-spacing:1px}.footer-brand span{color:var(--green)}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;background:#25d366;color:#062d13;border-radius:50px;padding:14px 18px;font-weight:800;box-shadow:0 10px 28px #0003}
+    .price-list{background:#fff}.price-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 12px 35px #17220f08}
+    .price-table{width:100%;border-collapse:collapse;min-width:680px;text-align:left}.price-table th{background:#111711;color:#fff;padding:17px 20px;font-size:12px;letter-spacing:1px;text-transform:uppercase}.price-table th:first-child{width:48%}
+    .price-table td{padding:15px 20px;border-bottom:1px solid #edf0ea;font-size:14px;line-height:1.5}.price-table tbody tr:last-child td{border-bottom:0}.price-table tbody tr:hover{background:#f6fbf2}.price-table td:first-child{font-weight:700;color:#20291e}
+    .price{font-weight:800;color:#398d19;white-space:nowrap}.online{color:#596354;font-weight:600}.price-note{margin:17px 0 0;color:#687265;font-size:12px;line-height:1.7}
+    @media(max-width:850px){.links{gap:16px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-art{min-height:350px}.hero-logo{width:310px}.orbit{width:360px;height:360px}.about-grid{gap:35px}.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:650px){.topbar .container{justify-content:center}.nav{height:70px}.brand img{width:48px;height:48px}.menu-btn{display:block}.links{display:none;position:absolute;top:70px;left:0;right:0;background:#101310;padding:20px;flex-direction:column;align-items:stretch;border-top:1px solid #30382e}.links.open{display:flex}.links .btn{text-align:center}.hero-grid{padding-top:50px;min-height:auto}.hero-art{min-height:320px}.hero-logo{width:270px}.orbit{width:310px;height:310px}.float-tag{left:0;bottom:10px}.trust-grid{grid-template-columns:1fr 1fr;row-gap:18px}.trust-item{justify-content:flex-start;font-size:12px}section{padding:65px 0}.service-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column}.form-row{grid-template-columns:1fr}}
+    @media(max-width:430px){.service-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.contact-panel,.contact-info{padding:23px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Reliable digital and cyber café services</span><span>Serving you with speed, care &amp; confidence</span></div></div>
+  <header><div class="container nav">
+    <a class="brand" href="#home"><img src="logo.svg" alt="Torabora Cyber logo"><span>TORABORA<small>CYBER</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="links" id="navLinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#price-list">Price List</a><a href="#about">About Us</a><a href="#contact">Contact</a><a class="btn" href="#contact">Get in touch ↗</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container hero-grid"><div>
+      <div class="eyebrow">Your trusted digital service centre</div><h1>Smart solutions.<br><span>Simple service.</span></h1>
+      <p>Welcome to Torabora Cyber — your convenient destination for everyday computer, document and online services. We make getting things done easier, faster and hassle-free.</p>
+      <div class="hero-actions"><a class="btn" href="#services">Explore our services <span>→</span></a><a class="btn btn-outline" href="#contact">Contact us</a></div>
+      <div class="hero-note"><i class="pulse"></i><span><strong>Friendly support</strong> for your everyday digital needs</span></div>
+    </div><div class="hero-art"><div class="orbit"></div><img class="hero-logo" src="logo.svg" alt="Torabora Cyber green headset and computer logo"><div class="float-tag">TORABORA CYBER<span>Technology made convenient</span></div></div></div></section>
+    <div class="trust"><div class="container trust-grid"><div class="trust-item"><b>✓</b> Friendly assistance</div><div class="trust-item"><b>⚡</b> Quick turnaround</div><div class="trust-item"><b>◎</b> Convenient services</div><div class="trust-item"><b>★</b> Customer focused</div></div></div>
+    <section class="services" id="services"><div class="container"><div class="section-head"><div class="eyebrow">What we do</div><h2>Our Cyber Café Services</h2><p>From document preparation to online applications, get practical help with the services you need.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">🖨️</div><h3>Printing</h3><p>Clear and convenient document printing for your personal, school and business needs.</p></article>
+        <article class="service-card"><div class="service-icon">📄</div><h3>Photocopying</h3><p>Quick photocopying of forms, certificates, reports and other important documents.</p></article>
+        <article class="service-card"><div class="service-icon">📧</div><h3>Scanning &amp; Email</h3><p>Scan documents and get help sending or receiving files through email.</p></article>
+        <article class="service-card"><div class="service-icon">⌨️</div><h3>Typing &amp; Formatting</h3><p>Professional typing, editing and formatting of letters, CVs, reports and applications.</p></article>
+        <article class="service-card"><div class="service-icon">🌐</div><h3>Online Applications</h3><p>Assistance with online forms, registrations, bookings and other digital applications.</p></article>
+        <article class="service-card"><div class="service-icon">📚</div><h3>Lamination &amp; Binding</h3><p>Help protect and present your important documents with finishing services.</p></article>
+      </div></div></section>
+    <section class="price-list" id="price-list"><div class="container"><div class="section-head"><div class="eyebrow">Clear &amp; transparent pricing</div><h2>Services &amp; Price List</h2><p>Our service charges and applicable online payments, as provided by Torabora Cyber.</p></div>
+      <div class="price-wrap"><table class="price-table"><thead><tr><th>Services offered</th><th>Price per service</th><th>Online payment</th></tr></thead><tbody>
+        <tr><td>1. KRA PIN Registration</td><td class="price">KSh 200</td><td class="online">Nil</td></tr><tr><td>2. KRA Retrieval</td><td class="price">KSh 200</td><td class="online">Nil</td></tr>
+        <tr><td>3. KRA Returns (P9 returns &amp; NIL returns)</td><td class="price">KSh 200</td><td class="online">Not specified</td></tr><tr><td>4. Temporary Passport</td><td class="price">KSh 250</td><td class="online">KSh 350</td></tr>
+        <tr><td>5. Permanent Passport</td><td class="price">KSh 600</td><td class="online">KSh 4,550 / KSh 6,050</td></tr><tr><td>6. Driving Licence Renewal (1-year renewal)</td><td class="price">KSh 200</td><td class="online">KSh 650 (1 year) / KSh 3,050 (3-year smart DL)</td></tr>
+        <tr><td>7. Passport Photo</td><td class="price">KSh 100</td><td class="online">Nil</td></tr><tr><td>8. Payslip Printout</td><td class="price">KSh 20 per payslip</td><td class="online">Nil</td></tr>
+        <tr><td>9. NHIF Registration</td><td class="price">KSh 200</td><td class="online">Nil</td></tr><tr><td>10. eCitizen Services</td><td class="price">KSh 200</td><td class="online">Not specified</td></tr>
+        <tr><td>11. TIMS Account Opening</td><td class="price">KSh 200</td><td class="online">Not specified</td></tr><tr><td>12. Good Conduct Application</td><td class="price">KSh 200</td><td class="online">KSh 1,050</td></tr>
+        <tr><td>13. SGR Booking</td><td class="price">KSh 150</td><td class="online">Amount depends on preferred destination</td></tr><tr><td>14. Typesetting</td><td class="price">KSh 50 per page</td><td class="online">Nil</td></tr>
+        <tr><td>15. Printing — Black &amp; White</td><td class="price">KSh 10 per page</td><td class="online">Not specified</td></tr><tr><td>15. Printing — Coloured</td><td class="price">KSh 20 per page</td><td class="online">Not specified</td></tr>
+        <tr><td>16. Good Conduct Certificate Printing</td><td class="price">KSh 50</td><td class="online">Not specified</td></tr><tr><td>17. NSSF Application</td><td class="price">KSh 200</td><td class="online">Not specified</td></tr>
+      </tbody></table></div><p class="price-note">Note: “Nil” and “Not specified” are shown according to the information supplied. Online payment amounts are listed separately from Torabora Cyber service charges. Please confirm the applicable passport payment option before publishing.</p>
+    </div></section>
+    <section id="about"><div class="container about-grid"><div class="about-visual"><img src="logo.svg" alt="Torabora Cyber brand logo"></div><div class="about-copy"><div class="eyebrow">About Torabora</div><h2>Your everyday partner for digital tasks.</h2>
+      <p>At Torabora Cyber, our aim is to make technology and essential digital services more accessible. Whether you need help preparing a document, printing important papers or completing an online task, we are here to help.</p>
+      <ul class="check-list"><li><span class="check">✓</span> Helpful, customer-focused service</li><li><span class="check">✓</span> Support for everyday document needs</li><li><span class="check">✓</span> Convenient assistance with online tasks</li></ul><a class="btn" href="#contact">Talk to our team →</a>
+    </div></div></section>
+    <section class="cta"><div class="container cta-inner"><div><h2>Need a hand with a digital task?</h2><p>Reach out to Torabora Cyber and let us help you get it done.</p></div><a class="btn" href="#contact">Make an enquiry →</a></div></section>
+    <section class="contact" id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>We're ready to assist</h2><p>Contact us for service enquiries, pricing and directions. We look forward to serving you.</p></div>
+      <div class="contact-grid"><div class="contact-info"><h3>Contact Torabora Cyber</h3><p>Have a question or need a service? Call or message us using the details below.</p>
+        <div class="contact-line"><div class="service-icon">📍</div><div><strong>Our Location</strong><span>Along Bakery Road</span></div></div>
+        <div class="contact-line"><div class="service-icon">📞</div><div><strong>Call Us</strong><span><a href="tel:+254777825518">0777 825 518</a></span></div></div>
+        <div class="contact-line"><div class="service-icon">✉️</div><div><strong>Email</strong><span>Add your business email address</span></div></div>
+        <div class="contact-line"><div class="service-icon">🕒</div><div><strong>Opening Hours</strong><span>Add your business opening hours</span></div></div>
+      </div><div class="contact-panel"><h3>Send an enquiry</h3><p>Fill in your details and WhatsApp will open with your enquiry ready to send.</p>
+        <form id="enquiryForm"><div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div><div class="field"><label for="phone">Phone number</label><input id="phone" placeholder="Your phone number"></div></div>
+          <div class="field"><label for="service">Service required</label><select id="service"><option>Printing</option><option>Photocopying</option><option>Scanning &amp; Email</option><option>Typing &amp; Formatting</option><option>Online Applications</option><option>Lamination &amp; Binding</option><option>Other enquiry</option></select></div>
+          <div class="field"><label for="message">How can we help?</label><textarea id="message" placeholder="Write your enquiry here..."></textarea></div><button class="btn" type="submit">Prepare enquiry →</button>
+          <p id="formNote" aria-live="polite" style="font-size:12px;margin-bottom:0">Submitting opens a WhatsApp message for you to review and send.</p>
+        </form></div></div>
+    </div></section>
+  </main>
+  <a class="whatsapp" href="https://wa.me/254777825518?text=Hello%20Torabora%20Cyber%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Torabora Cyber on WhatsApp">WhatsApp ↗</a>
+  <footer><div class="container footer-inner"><div class="footer-brand">TORABORA <span>CYBER</span></div><div>© <span id="year"></span> Torabora Cyber. All rights reserved.</div><div>Technology made convenient.</div></div></footer>
+  <script>
+    const WHATSAPP_NUMBER = "254777825518";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menuBtn=document.getElementById("menuBtn"), navLinks=document.getElementById("navLinks");
+    menuBtn.addEventListener("click",()=>navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
+    document.getElementById("enquiryForm").addEventListener("submit",e=>{
+      e.preventDefault();
+      const name=document.getElementById("name").value.trim();
+      const phone=document.getElementById("phone").value.trim();
+      const service=document.getElementById("service").value;
+      const message=document.getElementById("message").value.trim();
+      const text=`Hello Torabora Cyber, my name is ${name}.${phone?` My phone number is ${phone}.`:""} I am enquiring about: ${service}.${message?` Details: ${message}`:""}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,"_blank","noopener");
+    });
+  </script>
+</body>
+</html>
